@@ -19,7 +19,7 @@ Unlike in default Tinker's Construct the knightslime alloy needs these resources
 - Adamantium (previous age)<br>
 - Emerald<br>
 - Elementium<br>
-- Milk (from cows, etc. > put with bucket into the smeltery)<br>
+- Milk put with bucket into the smeltery) > To get **vanilla Milk you need a "Cow in a jar"** (Cooking for Blockheads mod)<br>
 - Elementium (Botania ingot)<br>
 
 ## Cobalt age
