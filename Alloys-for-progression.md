@@ -14,7 +14,12 @@ Unlike in default Tinker's Construct the knightslime alloy needs these resources
 - Terrasteel (Botania ingot)<br>
 - Honey (Forestry beekeping > put with bucket into the smeltery)<br>
 - Electrum Alloy (Gold+Silver)<br>
+
 ## Obsidian > Cobalt age
+###Smelting temperatures###
+By reaching obsidian age you will have to deal with a new problem:<br>
+Emeralds, Ardite, Cobalt (and their ores), Elementium, Pigiron, Manyullyn, Gaia Spirit and Gaia Steel need a smelting temperature way hotter then lava.<br>
+To reach those temperatures in the smeltery you will need to obtain _Liquid Starlight_ (Astral Sorcery mod).<br>
 ### Pigiron Alloy
 - Adamantium (previous age)<br>
 - Emerald<br>
