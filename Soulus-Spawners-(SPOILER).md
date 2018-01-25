@@ -1,6 +1,10 @@
 This page gives you an overview of the different kind of Soulus spawners implemented with AEONs 1.5
-If you want to find out yourself stop reading ! SPOILERS ahead ;)
+If you want to find out yourself stop reading ! **SPOILERS ahead** ;)
 
+## Obtaining Essences
+Almost all mobs drop Bones from Soulus. Combine them with a Pestle & Mortar to get Chunks and then use the chunks while holding them to get Essences. The type of bones you can obtain depend on the type of mob you kill. So basically you can only obtain Bones from an Age you already unlocked.
+Additionally Frozen Bones can be found in end city treasure chests.
+Scales for the boss spawner can drop from Twilight Forest bosses, the Ender Dragon and the 4 spawner bosses.
 
 ## STONE AGE
 Normal Bones / Chunks
